@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hortiflora — Fresh Fruits Showcase | By Hortigraduate</title>
+  <meta
+    name="description"
+    content="Hortiflora by Hortigraduate — Fresh orchard-sourced fruits portfolio, verified farm origins, and scientific quality care."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Top Info Strip -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span>Fresh Orchard Catalogue • Curated by Horticulture Graduates</span>
+      <span class="top-strip-right">Direct Farm Sourcing • Residue-Free Harvest</span>
+    </div>
+  </div>
+
+  <!-- Sticky BigBasket-inspired Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Hortiflora Home">
+        <img
+          src="./assets/hortiflora-logo.jpg"
+          alt="Hortiflora by Hortigraduate"
+          class="brand-logo-img"
+        />
+      </a>
+
+      <div class="search-box" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search fruits (e.g., Alphonso Mango, Apple, Grapes...)"
+          aria-label="Search fruits"
+        />
+        <button type="button" id="clearSearchBtn" class="clear-search hidden" aria-label="Clear search">
+          &times;
+        </button>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#fruits">Our Fruits</a>
+        <a href="#about">About Hortiflora</a>
+        <a href="#standards">Our Standards</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="loginOpenBtn" class="btn-login">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span id="loginBtnLabel">Login</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Category Sub-bar -->
+    <div class="category-bar">
+      <div class="container category-bar-inner">
+        <div class="category-pills" id="categoryPills" role="tablist" aria-label="Fruit categories">
+          <button type="button" class="pill active" data-category="all">All Fruits</button>
+          <button type="button" class="pill" data-category="seasonal">Seasonal Specials</button>
+          <button type="button" class="pill" data-category="daily">Daily Staples</button>
+          <button type="button" class="pill" data-category="citrus">Citrus &amp; Berries</button>
+          <button type="button" class="pill" data-category="exotic">Exotic Picks</button>
+        </div>
+        <div class="catalog-count-pill">
+          <span class="dot-live"></span>
+          <span id="visibleCountLabel">Showing 8 fresh fruits</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Showcase Banner -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-kicker">Hortiflora • By Hortigraduate</span>
+          <h1>Farm-Fresh Fruits, Graded by Horticulture Experts.</h1>
+          <p class="hero-subtitle">
+            Explore our daily orchard harvest portfolio with verified farm origins and
+            residue-free post-harvest care — crafted to showcase our freshest produce at a glance.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#fruits" class="btn-primary">Browse Fresh Fruits</a>
+            <a href="#about" class="btn-secondary">About Hortiflora</a>
+          </div>
+          <div class="hero-trust-row">
+            <div class="trust-chip">
+              <strong>100%</strong>
+              <span>Hortigraduate Graded</span>
+            </div>
+            <div class="trust-chip">
+              <strong>Zero</strong>
+              <span>Artificial Ripening</span>
+            </div>
+            <div class="trust-chip">
+              <strong>Direct</strong>
+              <span>Orchard Traceability</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-card">
+          <div class="hero-badge-float">Today’s Showcase</div>
+          <div class="hero-collage">
+            <div class="collage-item collage-main">
+              <img src="./assets/fruits/mango.jpg" alt="Fresh Alphonso Mangoes" />
+              <div class="collage-tag">
+                <span>Alphonso Mango</span>
+                <strong>Ratnagiri</strong>
+              </div>
+            </div>
+            <div class="collage-side">
+              <div class="collage-item">
+                <img src="./assets/fruits/strawberry.jpg" alt="Fresh Strawberries" />
+                <div class="collage-tag">
+                  <span>Strawberries</span>
+                  <strong>Mahabaleshwar</strong>
+                </div>
+              </div>
+              <div class="collage-item">
+                <img src="./assets/fruits/pomegranate.jpg" alt="Fresh Pomegranates" />
+                <div class="collage-tag">
+                  <span>Pomegranate</span>
+                  <strong>Solapur</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fruit Catalogue (BigBasket-style UI, Portfolio Showcase) -->
+    <section class="catalog-section" id="fruits">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Orchard Showcase</span>
+            <h2>Fresh Orchard Fruits</h2>
+            <p class="section-desc">
+              Browse our farm-fresh fruit collection by category. Click any fruit for origin and harvest details.
+            </p>
+          </div>
+          <div class="catalog-controls">
+            <label for="sortSelect" class="sort-label">Sort by:</label>
+            <select id="sortSelect" class="sort-select">
+              <option value="featured">Featured Harvest</option>
+              <option value="name-asc">Name: A to Z</option>
+              <option value="name-desc">Name: Z to A</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="fruit-grid" id="fruitGrid">
+          <!-- Fruit cards injected by app.js -->
+        </div>
+
+        <div class="empty-state hidden" id="emptyState">
+          <p>No fruits matched "<span id="emptyQueryText"></span>".</p>
+          <button type="button" id="resetFiltersBtn" class="btn-secondary">Show All Fruits</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Hortiflora Section -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-logo-panel">
+          <div class="about-logo-frame">
+            <img
+              src="./assets/hortiflora-logo.jpg"
+              alt="Hortiflora by Hortigraduate"
+              class="about-logo-img"
+            />
+          </div>
+          <div class="about-quote">
+            “Born from horticulture science — bringing honest, farm-fresh fruit quality straight to your table.”
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">Our Story</span>
+          <h2>About Hortiflora <span class="text-muted-inline">(By Hortigraduate)</span></h2>
+          <p>
+            <strong>Hortiflora</strong> is a fresh-fruit initiative founded by trained
+            <strong>Horticulture Graduates</strong> who understand fruit cultivation from blossom to harvest.
+            Instead of anonymous wholesale lots, every fruit showcased in our catalogue is hand-selected from
+            partner orchards at peak natural maturity.
+          </p>
+          <p>
+            This showcase gives our customers a clean, transparent view of seasonal availability, verified farm
+            origins, and post-harvest care — with the clarity of modern produce browsing and the personal trust of
+            a grower-led brand.
+          </p>
+
+          <div class="about-pillars" id="standards">
+            <div class="pillar-card">
+              <div class="pillar-icon">🌿</div>
+              <div>
+                <h3>Scientific Selection</h3>
+                <p>Checked for natural Brix sweetness, firmness, and zero calcium-carbide ripening.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">🚜</div>
+              <div>
+                <h3>Direct Orchard Links</h3>
+                <p>Sourced directly from Ratnagiri, Kashmir, Nashik, Nagpur, and Mahabaleshwar farms.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">📦</div>
+              <div>
+                <h3>Hygienic Grading</h3>
+                <p>Cleanly sorted and cushioned by hand at the orchard for peak freshness.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">💚</div>
+              <div>
+                <h3>Orchard Traceability</h3>
+                <p>Every fruit lot carries clear regional origin and harvest care notes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Showcase Enquiry Section -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-card">
+        <div class="contact-info">
+          <span class="section-eyebrow">Get in Touch</span>
+          <h2>Want to Enquire About Today’s Harvest?</h2>
+          <p>
+            Reach out to the Hortiflora team for daily availability, bulk family boxes, or seasonal fruit gifts.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="tel:+919876543210" class="contact-pill">
+            <span>📞</span>
+            <div>
+              <small>Call Hortiflora</small>
+              <strong>+91 98765 43210</strong>
+            </div>
+          </a>
+          <a href="mailto:hello@hortiflora.in" class="contact-pill">
+            <span>✉️</span>
+            <div>
+              <small>Email Us</small>
+              <strong>hello@hortiflora.in</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="./assets/hortiflora-logo.jpg"
+          alt="Hortiflora by Hortigraduate"
+          class="footer-logo-img"
+        />
+        <p>Fresh Fruits Portfolio Showcase — Curated by Horticulture Graduates.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#fruits">Our Fruits</a>
+        <a href="#about">About Hortiflora</a>
+        <a href="#standards">Our Standards</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-copy">
+        &copy; <span id="yearSpan"></span> Hortiflora by Hortigraduate. Portfolio UI Showcase.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Simple Single Login Modal -->
+  <div class="modal-backdrop hidden" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="modal-card login-modal-card">
+      <button type="button" class="modal-close" id="closeLoginModal" aria-label="Close login modal">&times;</button>
+      <div class="login-brand-wrap">
+        <img src="./assets/hortiflora-logo.jpg" alt="Hortiflora" class="login-logo-img" />
+      </div>
+      <h2 id="loginTitle">Customer Login</h2>
+      <p class="modal-subtext">Sign in with your name or phone/email to view your Hortiflora member greeting.</p>
+
+      <form id="loginForm" class="login-form">
+        <div class="form-field">
+          <label for="loginIdentifier">Mobile Number or Email</label>
+          <input
+            type="text"
+            id="loginIdentifier"
+            placeholder="e.g. ananya@example.com or 9876543210"
+            required
+          />
+        </div>
+        <div class="form-field">
+          <label for="loginPassword">Password</label>
+          <input
+            type="password"
+            id="loginPassword"
+            placeholder="Enter password"
+            required
+          />
+        </div>
+        <button type="submit" class="btn-primary btn-full">Login to Hortiflora</button>
+      </form>
+
+      <div id="loggedInPanel" class="logged-in-panel hidden">
+        <div class="logged-avatar" id="loggedAvatar">H</div>
+        <h3 id="loggedGreeting">Signed in as Customer</h3>
+        <p class="modal-subtext">You are currently viewing the Hortiflora Fresh Fruits Showcase.</p>
+        <button type="button" id="logoutBtn" class="btn-secondary btn-full">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fruit Detail Showcase Modal -->
+  <div class="modal-backdrop hidden" id="fruitModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="modal-card detail-modal-card">
+      <button type="button" class="modal-close" id="closeFruitModal" aria-label="Close product modal">&times;</button>
+      <div class="detail-grid">
+        <div class="detail-img-wrap">
+          <span class="card-badge" id="detailBadge">Fresh</span>
+          <img id="detailImg" src="" alt="" />
+        </div>
+        <div class="detail-info">
+          <span class="detail-origin" id="detailOrigin">Hortiflora Orchard</span>
+          <h2 id="detailTitle">Fruit Name</h2>
+          <p class="detail-tagline" id="detailDesc"></p>
+
+          <div class="detail-meta-list">
+            <div><strong>Harvest Care:</strong> <span id="detailCare"></span></div>
+            <div><strong>Best Enjoyed:</strong> <span id="detailTip"></span></div>
+          </div>
+
+          <div class="detail-actions">
+            <a href="#contact" id="detailEnquireLink" class="btn-primary btn-full">Enquire About This Fruit</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./data/fruits.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
