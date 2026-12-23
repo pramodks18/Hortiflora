@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hortiflora — Fresh Fruits Showcase | By Hortigraduate</title>
+  <title>Hortiflora — 60+ Indian Fruits &amp; Local Vegetables | By Hortigraduate</title>
   <meta
     name="description"
-    content="Hortiflora by Hortigraduate — Fresh orchard-sourced fruits portfolio, verified farm origins, and scientific quality care."
+    content="Hortiflora by Hortigraduate — Showcase of 30 Indian fruits and 30 local farm vegetables with verified origins and scientific quality care."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,14 +14,14 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=20261223c" />
 </head>
 <body>
   <!-- Top Info Strip -->
   <div class="top-strip">
     <div class="container top-strip-inner">
-      <span>Fresh Orchard Catalogue • Curated by Horticulture Graduates</span>
-      <span class="top-strip-right">Direct Farm Sourcing • Residue-Free Harvest</span>
+      <span>30 Indian Fruits &amp; 30 Local Vegetables • Curated by Horticulture Graduates</span>
+      <span class="top-strip-right">Direct Farm Sourcing • Zero Carbide &amp; Zero Wax</span>
     </div>
   </div>
 
@@ -44,8 +44,8 @@
         <input
           type="search"
           id="searchInput"
-          placeholder="Search fruits (e.g., Alphonso Mango, Apple, Grapes...)"
-          aria-label="Search fruits"
+          placeholder="Search 60+ fruits &amp; vegetables (e.g., Mango, Bhindi, Palak, Guava...)"
+          aria-label="Search fruits or vegetables"
         />
         <button type="button" id="clearSearchBtn" class="clear-search hidden" aria-label="Clear search">
           &times;
@@ -53,9 +53,10 @@
       </div>
 
       <nav class="main-nav" aria-label="Primary navigation">
-        <a href="#fruits">Our Fruits</a>
+        <a href="#catalogue" data-nav-type="fruit">Fruits (30)</a>
+        <a href="#catalogue" data-nav-type="vegetable">Vegetables (30)</a>
+        <a href="#process">Our Process</a>
         <a href="#about">About Hortiflora</a>
-        <a href="#standards">Our Standards</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -73,16 +74,22 @@
     <!-- Category Sub-bar -->
     <div class="category-bar">
       <div class="container category-bar-inner">
-        <div class="category-pills" id="categoryPills" role="tablist" aria-label="Fruit categories">
-          <button type="button" class="pill active" data-category="all">All Fruits</button>
-          <button type="button" class="pill" data-category="seasonal">Seasonal Specials</button>
-          <button type="button" class="pill" data-category="daily">Daily Staples</button>
+        <div class="category-pills" id="categoryPills" role="tablist" aria-label="Produce categories">
+          <button type="button" class="pill active" data-category="all">All Categories</button>
+          <button type="button" class="pill" data-category="seasonal">Seasonal &amp; Tropical</button>
+          <button type="button" class="pill" data-category="daily">Daily Fruits</button>
           <button type="button" class="pill" data-category="citrus">Citrus &amp; Berries</button>
+          <button type="button" class="pill" data-category="melons">Melons</button>
           <button type="button" class="pill" data-category="exotic">Exotic Picks</button>
+          <button type="button" class="pill" data-category="daily-veg">Daily Kitchen</button>
+          <button type="button" class="pill" data-category="gourds">Gourds &amp; Vine</button>
+          <button type="button" class="pill" data-category="leafy">Leafy &amp; Herbs</button>
+          <button type="button" class="pill" data-category="roots">Roots &amp; Tubers</button>
+          <button type="button" class="pill" data-category="pods">Pods, Beans &amp; Chillies</button>
         </div>
         <div class="catalog-count-pill">
           <span class="dot-live"></span>
-          <span id="visibleCountLabel">Showing 8 fresh fruits</span>
+          <span id="visibleCountLabel">Showing 60 fresh items</span>
         </div>
       </div>
     </div>
@@ -94,27 +101,28 @@
       <div class="container hero-grid">
         <div class="hero-content">
           <span class="hero-kicker">Hortiflora • By Hortigraduate</span>
-          <h1>Farm-Fresh Fruits, Graded by Horticulture Experts.</h1>
+          <h1>60+ Indian Fruits &amp; Local Vegetables, Graded by Experts.</h1>
           <p class="hero-subtitle">
-            Explore our daily orchard harvest portfolio with verified farm origins and
-            residue-free post-harvest care — crafted to showcase our freshest produce at a glance.
+            Explore our complete orchard and regional farm showcase — featuring 30 classic Indian fruits and
+            30 everyday local vegetables with verified farm origins and scientific post-harvest care.
           </p>
           <div class="hero-cta-row">
-            <a href="#fruits" class="btn-primary">Browse Fresh Fruits</a>
+            <a href="#catalogue" class="btn-primary" data-nav-type="fruit">Explore 30 Fruits</a>
+            <a href="#catalogue" class="btn-secondary" data-nav-type="vegetable">Explore 30 Vegetables</a>
             <a href="#about" class="btn-secondary">About Hortiflora</a>
           </div>
           <div class="hero-trust-row">
             <div class="trust-chip">
+              <strong>30 Fruits</strong>
+              <span>Indian Orchard Harvest</span>
+            </div>
+            <div class="trust-chip">
+              <strong>30 Vegetables</strong>
+              <span>Local Farm Staples</span>
+            </div>
+            <div class="trust-chip">
               <strong>100%</strong>
               <span>Hortigraduate Graded</span>
-            </div>
-            <div class="trust-chip">
-              <strong>Zero</strong>
-              <span>Artificial Ripening</span>
-            </div>
-            <div class="trust-chip">
-              <strong>Direct</strong>
-              <span>Orchard Traceability</span>
             </div>
           </div>
         </div>
@@ -138,27 +146,59 @@
                 </div>
               </div>
               <div class="collage-item">
-                <img src="./assets/fruits/pomegranate.jpg" alt="Fresh Pomegranates" />
+                <img src="./assets/vegetables/tomato.jpg" alt="Fresh Vine Tomatoes" />
                 <div class="collage-tag">
-                  <span>Pomegranate</span>
-                  <strong>Solapur</strong>
+                  <span>Vine Tomatoes</span>
+                  <strong>Narayangaon</strong>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </div>
+
+      <!-- Regional Sourcing Marquee Strip -->
+      <div class="container">
+        <div class="origins-strip">
+          <span class="origins-label">Sourced Across India:</span>
+          <div class="origins-tags">
+            <span>Ratnagiri</span>
+            <span>Nashik</span>
+            <span>Kashmir</span>
+            <span>Nagpur</span>
+            <span>Mahabaleshwar</span>
+            <span>Muzaffarpur</span>
+            <span>Malwa Plateau</span>
+            <span>Nilgiris</span>
+            <span>Konkan</span>
+            <span>Guntur</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Fruit Catalogue (BigBasket-style UI, Portfolio Showcase) -->
-    <section class="catalog-section" id="fruits">
+    <!-- Produce Catalogue (BigBasket-style UI, Portfolio Showcase) -->
+    <section class="catalog-section" id="catalogue">
       <div class="container">
+        <!-- Main Produce Tabs: All / Fruits / Vegetables -->
+        <div class="produce-tabs-bar" id="produceTabs" role="tablist" aria-label="Produce type tabs">
+          <button type="button" class="produce-tab active" data-type="all" role="tab" aria-selected="true">
+            All Produce <span class="tab-count" id="countAll">60</span>
+          </button>
+          <button type="button" class="produce-tab" data-type="fruit" role="tab" aria-selected="false">
+            Fruits <span class="tab-count" id="countFruit">30</span>
+          </button>
+          <button type="button" class="produce-tab" data-type="vegetable" role="tab" aria-selected="false">
+            Vegetables <span class="tab-count" id="countVeg">30</span>
+          </button>
+        </div>
+
         <div class="section-header">
           <div>
-            <span class="section-eyebrow">Orchard Showcase</span>
-            <h2>Fresh Orchard Fruits</h2>
-            <p class="section-desc">
-              Browse our farm-fresh fruit collection by category. Click any fruit for origin and harvest details.
+            <span class="section-eyebrow" id="catalogEyebrow">Orchard &amp; Farm Showcase</span>
+            <h2 id="catalogHeading">Fresh Fruits &amp; Vegetables</h2>
+            <p class="section-desc" id="catalogDesc">
+              Switch between Fruits (30) and Vegetables (30) tabs above or filter by category. Click any item for harvest details.
             </p>
           </div>
           <div class="catalog-controls">
@@ -172,12 +212,47 @@
         </div>
 
         <div class="fruit-grid" id="fruitGrid">
-          <!-- Fruit cards injected by app.js -->
+          <!-- Produce cards injected by app.js -->
         </div>
 
         <div class="empty-state hidden" id="emptyState">
-          <p>No fruits matched "<span id="emptyQueryText"></span>".</p>
-          <button type="button" id="resetFiltersBtn" class="btn-secondary">Show All Fruits</button>
+          <p>No produce matched "<span id="emptyQueryText"></span>".</p>
+          <button type="button" id="resetFiltersBtn" class="btn-secondary">Show All Produce</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Farm-to-Table Process Section -->
+    <section class="process-section" id="process">
+      <div class="container">
+        <div class="process-header">
+          <span class="section-eyebrow">How Hortiflora Works</span>
+          <h2>From Indian Farms to Your Table</h2>
+          <p class="section-desc">
+            Every fruit and vegetable in our showcase goes through four horticulture-led quality checkpoints.
+          </p>
+        </div>
+        <div class="process-grid">
+          <div class="process-step">
+            <span class="step-num">01</span>
+            <h3>Orchard &amp; Farm Tie-Ups</h3>
+            <p>Direct partnerships with regional growers across Maharashtra, Kashmir, Himachal, UP, Bihar, and Tamil Nadu.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">02</span>
+            <h3>Maturity Harvest</h3>
+            <p>Picked at peak natural sugar and crispness rather than premature bulk harvesting.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">03</span>
+            <h3>Hortigraduate Grading</h3>
+            <p>Inspected by trained horticulture graduates for natural colour, firmness, and zero chemical ripening.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">04</span>
+            <h3>Clean Showcase</h3>
+            <p>Sorted gently into ventilated crates so produce reaches customers crisp, clean, and traceable.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -194,7 +269,7 @@
             />
           </div>
           <div class="about-quote">
-            “Born from horticulture science — bringing honest, farm-fresh fruit quality straight to your table.”
+            “Born from horticulture science — bringing honest, farm-fresh quality straight to your table.”
           </div>
         </div>
 
@@ -202,15 +277,15 @@
           <span class="section-eyebrow">Our Story</span>
           <h2>About Hortiflora <span class="text-muted-inline">(By Hortigraduate)</span></h2>
           <p>
-            <strong>Hortiflora</strong> is a fresh-fruit initiative founded by trained
-            <strong>Horticulture Graduates</strong> who understand fruit cultivation from blossom to harvest.
-            Instead of anonymous wholesale lots, every fruit showcased in our catalogue is hand-selected from
-            partner orchards at peak natural maturity.
+            <strong>Hortiflora</strong> is a fresh-produce initiative founded by trained
+            <strong>Horticulture Graduates</strong> who understand cultivation from blossom to harvest.
+            Instead of anonymous wholesale lots, every fruit and vegetable showcased in our catalogue is
+            selected from partner orchards and farms at peak natural maturity.
           </p>
           <p>
-            This showcase gives our customers a clean, transparent view of seasonal availability, verified farm
-            origins, and post-harvest care — with the clarity of modern produce browsing and the personal trust of
-            a grower-led brand.
+            This portfolio gives our customers a clean, transparent view of 30 Indian fruits and 30 local
+            vegetables — with regional origins, seasonal highlights, and post-harvest care tips backed by
+            horticultural expertise.
           </p>
 
           <div class="about-pillars" id="standards">
@@ -218,28 +293,28 @@
               <div class="pillar-icon">🌿</div>
               <div>
                 <h3>Scientific Selection</h3>
-                <p>Checked for natural Brix sweetness, firmness, and zero calcium-carbide ripening.</p>
+                <p>Checked for natural sweetness, firmness, and zero artificial ripening agents.</p>
               </div>
             </div>
             <div class="pillar-card">
               <div class="pillar-icon">🚜</div>
               <div>
-                <h3>Direct Orchard Links</h3>
-                <p>Sourced directly from Ratnagiri, Kashmir, Nashik, Nagpur, and Mahabaleshwar farms.</p>
+                <h3>Direct Farm Links</h3>
+                <p>Sourced directly from Ratnagiri, Kashmir, Nashik, Nagpur, Malwa, and Sahyadri farms.</p>
               </div>
             </div>
             <div class="pillar-card">
               <div class="pillar-icon">📦</div>
               <div>
                 <h3>Hygienic Grading</h3>
-                <p>Cleanly sorted and cushioned by hand at the orchard for peak freshness.</p>
+                <p>Cleanly sorted and cushioned by hand at the farm for peak freshness.</p>
               </div>
             </div>
             <div class="pillar-card">
               <div class="pillar-icon">💚</div>
               <div>
-                <h3>Orchard Traceability</h3>
-                <p>Every fruit lot carries clear regional origin and harvest care notes.</p>
+                <h3>Farm Traceability</h3>
+                <p>Every fruit and vegetable lot carries clear regional origin and harvest care notes.</p>
               </div>
             </div>
           </div>
@@ -254,7 +329,7 @@
           <span class="section-eyebrow">Get in Touch</span>
           <h2>Want to Enquire About Today’s Harvest?</h2>
           <p>
-            Reach out to the Hortiflora team for daily availability, bulk family boxes, or seasonal fruit gifts.
+            Reach out to the Hortiflora team for daily availability of fresh Indian fruits, local farm vegetables, or seasonal assortments.
           </p>
         </div>
         <div class="contact-actions">
@@ -286,12 +361,13 @@
           alt="Hortiflora by Hortigraduate"
           class="footer-logo-img"
         />
-        <p>Fresh Fruits Portfolio Showcase — Curated by Horticulture Graduates.</p>
+        <p>Fresh Fruits &amp; Local Vegetables Showcase — Curated by Horticulture Graduates.</p>
       </div>
       <div class="footer-links">
-        <a href="#fruits">Our Fruits</a>
+        <a href="#catalogue" data-nav-type="fruit">Fruits (30)</a>
+        <a href="#catalogue" data-nav-type="vegetable">Vegetables (30)</a>
+        <a href="#process">Our Process</a>
         <a href="#about">About Hortiflora</a>
-        <a href="#standards">Our Standards</a>
         <a href="#contact">Contact</a>
       </div>
       <div class="footer-copy">
@@ -299,6 +375,11 @@
       </div>
     </div>
   </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="backToTopBtn" class="back-to-top hidden" aria-label="Back to top">
+    ↑ Top
+  </button>
 
   <!-- Simple Single Login Modal -->
   <div class="modal-backdrop hidden" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
@@ -325,7 +406,7 @@
           <input
             type="password"
             id="loginPassword"
-            placeholder="Enter password"
+            placeholder="Enter any demo password"
             required
           />
         </div>
@@ -335,13 +416,13 @@
       <div id="loggedInPanel" class="logged-in-panel hidden">
         <div class="logged-avatar" id="loggedAvatar">H</div>
         <h3 id="loggedGreeting">Signed in as Customer</h3>
-        <p class="modal-subtext">You are currently viewing the Hortiflora Fresh Fruits Showcase.</p>
+        <p class="modal-subtext">You are currently viewing the Hortiflora Fresh Produce Showcase.</p>
         <button type="button" id="logoutBtn" class="btn-secondary btn-full">Logout</button>
       </div>
     </div>
   </div>
 
-  <!-- Fruit Detail Showcase Modal -->
+  <!-- Produce Detail Showcase Modal -->
   <div class="modal-backdrop hidden" id="fruitModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
     <div class="modal-card detail-modal-card">
       <button type="button" class="modal-close" id="closeFruitModal" aria-label="Close product modal">&times;</button>
@@ -351,8 +432,8 @@
           <img id="detailImg" src="" alt="" />
         </div>
         <div class="detail-info">
-          <span class="detail-origin" id="detailOrigin">Hortiflora Orchard</span>
-          <h2 id="detailTitle">Fruit Name</h2>
+          <span class="detail-origin" id="detailOrigin">Hortiflora Farm</span>
+          <h2 id="detailTitle">Produce Name</h2>
           <p class="detail-tagline" id="detailDesc"></p>
 
           <div class="detail-meta-list">
@@ -361,14 +442,14 @@
           </div>
 
           <div class="detail-actions">
-            <a href="#contact" id="detailEnquireLink" class="btn-primary btn-full">Enquire About This Fruit</a>
+            <a href="#contact" id="detailEnquireLink" class="btn-primary btn-full">Enquire About This Item</a>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <script src="./data/fruits.js"></script>
-  <script src="./app.js"></script>
+  <script src="./data/fruits.js?v=20261223c"></script>
+  <script src="./app.js?v=20261223c"></script>
 </body>
 </html>
